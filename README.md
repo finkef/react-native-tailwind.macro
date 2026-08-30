@@ -1,3 +1,5 @@
+
+
 # react-native-tailwind.macro ✨
 
 ![npm version](https://img.shields.io/npm/v/react-native-tailwind.macro)
@@ -53,6 +55,7 @@ const Status = ({ isActive, labelColor }) => {
   - [Using the tw prop](#using-the-tw-prop)
   - [useTailwindStyles](#usetailwindstyles)
   - [TailwindProvider](#tailwindprovider)
+  - [getInitialColorScheme](#getinitialcolorscheme)
   - [Macro Options](#macro-options)
 - [Next.js SSR Setup](#nextjs-ssr-setup)
 - [How it works](#how-it-works)
